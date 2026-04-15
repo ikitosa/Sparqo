@@ -1,0 +1,7 @@
+/* TEAM */
+Company: Sparqo
+Site: sparqo.net
+
+/* SITE */
+Standards: HTML5, CSS3
+Software: Handcoded

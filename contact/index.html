@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Sparqo</title>
+  <meta name="description" content="Свяжитесь со Sparqo: оставьте заявку, чтобы обсудить автоматизацию, управленческий контур или международное развитие.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Контакты — Sparqo">
+  <meta property="og:description" content="Оставьте заявку и обсудите с Sparqo автоматизацию, консалтинг или международное развитие.">
+  <meta property="og:url" content="https://sparqo.net/contact/">
+  <meta property="og:image" content="https://sparqo.net/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sparqo.net/og-image.png">
+  <link rel="canonical" href="https://sparqo.net/contact/">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/style.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/" class="header__logo" aria-label="Sparqo — на главную">Sparqo <span>Выстраиваем систему для роста</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="/#services">Услуги</a>
+        <a class="nav__link" href="/#process">Процесс</a>
+        <a class="nav__link" href="/#cases">Кейсы</a>
+        <a class="nav__link" href="/privacy/">Политика</a>
+        <a class="nav__cta" href="#lead-form">Оставить заявку</a>
+      </nav>
+      <button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div id="mobile-menu" class="mobile-menu" role="dialog" aria-hidden="true" aria-label="Навигация">
+    <a href="/#services">Услуги</a>
+    <a href="/#process">Процесс</a>
+    <a href="/#cases">Кейсы</a>
+    <a href="/privacy/">Политика</a>
+    <a href="#lead-form">Оставить заявку</a>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section__eyebrow">Контакты</div>
+        <h1 class="page-hero__title">Давайте обсудим задачу и поймём, где Sparqo даст наибольший эффект</h1>
+        <p class="page-hero__desc">Оставьте заявку — свяжемся, обсудим автоматизацию, управленческий контур или международное развитие. Сразу по делу.</p>
+      </div>
+    </section>
+
+    <section class="section section--dark" style="padding-top: 48px;">
+      <div class="container">
+        <div class="contact-grid">
+          <aside class="contact-sidebar">
+            <article class="contact-card">
+              <h2 class="contact-card__title">Контактные каналы</h2>
+              <div style="margin-top:16px;">
+                <a class="contact-item" href="https://t.me/sparqo" target="_blank" rel="noopener">
+                  <span class="contact-item__label">Telegram</span>
+                  <span class="contact-item__value">@sparqo</span>
+                </a>
+                <a class="contact-item" href="mailto:hello@sparqo.com">
+                  <span class="contact-item__label">Почта</span>
+                  <span class="contact-item__value">hello@sparqo.com</span>
+                </a>
+                <div class="contact-item" style="cursor:default;">
+                  <span class="contact-item__label">Формат старта</span>
+                  <span class="contact-item__value">Диагностика → Решение → Внедрение</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="contact-card contact-card--dark">
+              <h2 class="contact-card__title">Что происходит после заявки</h2>
+              <ol>
+                <li>Получаем форму и смотрим контекст задачи.</li>
+                <li>Связываемся и уточняем вводные.</li>
+                <li>Определяем формат: аудит, внедрение или сопровождение.</li>
+              </ol>
+            </article>
+          </aside>
+
+          <section class="form-card" aria-labelledby="lead-form-title">
+            <h2 id="lead-form-title" class="form-card__title">Оставить заявку</h2>
+            <p class="form-card__desc">Заявка попадает к нам напрямую. Ответим в течение рабочего дня.</p>
+
+            <form id="lead-form" class="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you/">
+              <input type="hidden" name="form-name" value="contact">
+              <p class="form__hidden"><label>Не заполняйте: <input name="bot-field"></label></p>
+
+              <div class="form__row">
+                <label class="form-field">
+                  <span class="form-field__label">Имя *</span>
+                  <input class="form-field__input" type="text" name="name" required autocomplete="name" placeholder="Как к вам обращаться">
+                </label>
+                <label class="form-field">
+                  <span class="form-field__label">Компания</span>
+                  <input class="form-field__input" type="text" name="company" autocomplete="organization" placeholder="Название компании">
+                </label>
+                <label class="form-field">
+                  <span class="form-field__label">Email *</span>
+                  <input class="form-field__input" type="email" name="email" required autocomplete="email" placeholder="name@company.com">
+                </label>
+                <label class="form-field">
+                  <span class="form-field__label">Телефон</span>
+                  <input class="form-field__input" type="tel" name="phone" autocomplete="tel" placeholder="+7 или международный">
+                </label>
+                <label class="form-field form-field--full">
+                  <span class="form-field__label">Направление *</span>
+                  <select class="form-field__input" name="service" required>
+                    <option value="" selected disabled>Выберите направление</option>
+                    <option>Автоматизация процессов</option>
+                    <option>Управленческий и финансовый консалтинг</option>
+                    <option>Международное развитие</option>
+                    <option>Комплексный проект</option>
+                  </select>
+                </label>
+                <label class="form-field form-field--full">
+                  <span class="form-field__label">Опишите задачу *</span>
+                  <textarea class="form-field__input" name="message" required placeholder="Что уже происходит, где узкое место, какой результат нужен"></textarea>
+                </label>
+              </div>
+
+              <label class="form-check">
+                <input type="checkbox" name="consent" required>
+                <span>Согласен на обработку персональных данных в соответствии с <a href="/privacy/">политикой конфиденциальности</a>.</span>
+              </label>
+
+              <div class="form__actions">
+                <button class="btn btn--blue" type="submit">Отправить заявку</button>
+                <p class="form__note">После отправки — страница подтверждения.</p>
+              </div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__name">Sparqo</p>
+        <p class="footer__desc">Выстраиваем систему для роста.</p>
+        <p class="footer__copy">© 2026 Sparqo</p>
+      </div>
+      <div>
+        <div class="footer__links">
+          <a href="/">Главная</a>
+          <a href="/#cases">Кейсы</a>
+          <a href="/privacy/">Политика</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js?v=2" defer></script>
+</body>
+</html>
